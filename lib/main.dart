@@ -1,5 +1,5 @@
-import 'Tasks_Nti/Task2_Nti.dart' as task2;
+import 'Tasks_Nti/Task1_Nti.dart' as task1;
 
 void main() {
-  task2.main();
+  task1.main();
 }
